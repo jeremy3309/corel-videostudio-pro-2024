@@ -62,3 +62,4 @@ Save your own workspace layout and a project template on day one, with your usua
 Corel and VideoStudio are trademarks of Corel Corporation. This page is an independent write-up and is not affiliated with or endorsed by Corel. Feature names and behavior may differ between builds and regional releases.
 
 <!-- m:825b740a46 -->
+
